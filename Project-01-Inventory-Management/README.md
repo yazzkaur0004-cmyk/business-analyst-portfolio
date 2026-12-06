@@ -37,5 +37,25 @@ These discrepancies create challenges for inventory accuracy, stock availability
 ### Project Status
 
 In progress.
-
 *This is an independent portfolio project using fictional business data. It does not represent work performed for an actual client.*
+## Process Mapping
+
+### AS-IS Process
+Documents the existing inventory receiving process in the fictional business scenario and highlights potential process gaps.
+
+### TO-BE Process
+Presents the proposed improved inventory receiving process, including:
+- Purchase order verification.
+- Physical stock counting and inspection.
+- Recording actual quantities received.
+- Discrepancy investigation.
+- Manager approval and rejection controls.
+- Correction and resubmission workflow.
+
+### Expected Improvements
+- Improved inventory record accuracy.
+- Better discrepancy management.
+- Clear approval responsibilities.
+- Improved accountability through audit trails.
+
+**Note:** The TO-BE process is a proposed improvement for an independent fictional portfolio case study and requires stakeholder validation.
